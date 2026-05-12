@@ -23,7 +23,7 @@ export function AuthLayout() {
        </svg>
     </div>
     <h2 className="text-3xl font-bold tracking-tight">Gestão Inteligente</h2>
-    <p className="text-white/60 max-w-[300px]">Otimize o fluxo de trabalho do seu setor em poucos cliques.</p>
+    <p className="text-white/60 max-w-75">Otimize o fluxo de trabalho do seu setor em poucos cliques.</p>
   </div>
 
   {/* Frase no Rodapé */}

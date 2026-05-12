@@ -120,7 +120,7 @@ function FieldsList({ stepIndex, control, register }) {
             <option value="date">Data</option>
             <option value="boolean">Sim/Não</option>
           </select>
-          <div className="flex items-center gap-1 min-w-[90px]">
+          <div className="flex items-center gap-1 min-w-22.5">
              <input type="checkbox" {...register(`steps.${stepIndex}.campos.${fIndex}.obrigatorio`)} />
              <span className="text-[10px]">Obrigatório</span>
           </div>

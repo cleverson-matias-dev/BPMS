@@ -5,6 +5,7 @@ import { DashboardLayout } from '@/layouts/DashBoardLayout';
 import Login from '@/pages/Login';
 import { Instances } from '@/pages/Instances';
 import { Definitions } from '@/pages/Definitions';
+import { ProcessDashboard } from '@/pages/ProcessDashBoard';
 
 export function App() {
   return (
@@ -18,7 +19,7 @@ export function App() {
         {/* Grupo do Dashboard */}
         <Route path="/" element={<DashboardLayout />}>
           {/* Use index para a rota raiz do grupo ou defina sem a barra inicial */}
-          <Route index element={<Instances />} />
+          <Route index element={<ProcessDashboard />} />
           <Route path="instances" element={<Instances />} />
           <Route path="definitions" element={<Definitions />} />
           {/* Se tiver definições: <Route path="definitions" element={<Definitions />} /> */}
